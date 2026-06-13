@@ -1,9 +1,18 @@
+import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white">
 
       {/* HERO */}
       <section className="text-center py-20 px-6">
+        <div className="flex justify-center mb-8">
+  <Image
+    src="/logo-zentrox.png"
+    alt="Zentrox Car Wash"
+    width={300}
+    height={300}
+  />
+</div>
         <h1 className="text-6xl font-extrabold text-blue-500">
           ZENTROX CAR WASH
         </h1>
