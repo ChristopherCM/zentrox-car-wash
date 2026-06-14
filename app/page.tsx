@@ -3,32 +3,47 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white">
 
-      {/* HERO */}
-      <section className="text-center py-20 px-6">
-        <div className="flex justify-center mb-8">
-  <Image
-    src="/logo-zentrox.png"
-    alt="Zentrox Car Wash"
-    width={300}
-    height={300}
-  />
-</div>
-        <h1 className="text-6xl font-extrabold text-blue-500">
-          ZENTROX CAR WASH
-        </h1>
+      {/* HERO LAMBORGHINI */}
 
-        <p className="mt-6 text-xl text-gray-300">
-          Calidad, brillo y cuidado para tu vehículo
-        </p>
+<section
+  className="relative min-h-screen flex items-center justify-center bg-cover bg-center"
+  style={{
+    backgroundImage: "url('/hyundai.jpeg')",
+  }}
+>
 
-        <a
-          href="https://wa.me/593991881506"
-          target="_blank"
-          className="inline-block mt-8 bg-green-600 hover:bg-green-700 px-8 py-4 rounded-xl text-lg font-bold"
-        >
-          Reservar por WhatsApp
-        </a>
-      </section>
+  <div className="absolute inset-0 bg-black/70"></div>
+
+  <div className="relative z-10 text-center px-6">
+
+    
+    <h1 className="text-7xl md:text-9xl font-black text-white tracking-widest">
+      ZENTROX
+    </h1>
+
+    <h2 className="text-3xl md:text-5xl font-bold text-cyan-500 mt-4">
+      CAR WASH
+    </h2>
+
+    <p className="mt-8 text-2xl font-bold text-green-400">
+      POTENCIA • BRILLO • PRESENCIA
+    </p>
+
+    <p className="mt-4 text-gray-300 max-w-2xl mx-auto">
+      Dale a tu vehículo el cuidado premium que merece.
+    </p>
+
+    <a
+      href="https://wa.me/593991881506"
+      target="_blank"
+      className="inline-block mt-8 bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl text-lg font-bold"
+    >
+      Reservar por WhatsApp
+    </a>
+
+  </div>
+
+</section>
 
       {/* SERVICIOS */}
       <section className="max-w-6xl mx-auto px-6">
@@ -82,7 +97,7 @@ export default function Home() {
           Promociones
         </h2>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-3 gap-6">
 
           <div className="bg-green-700 rounded-2xl p-6">
             <h3 className="text-3xl font-bold">
@@ -110,11 +125,134 @@ export default function Home() {
             </p>
           </div>
 
-        </div>
+          <div className="bg-blue-700 rounded-2xl p-6">
+  <h3 className="text-3xl font-bold">
+    🚗 MARTES EXPRESS
+  </h3>
+
+  <p className="mt-4">
+    Martes a Jueves
+  </p>
+
+  <p className="text-4xl font-extrabold mt-4">
+    Desde $4
+  </p>
+
+  <p className="mt-2">
+    Lavado Express para Autos
+  </p>
+</div>
+          </div>
+
+         </section>
+
+          {/* UBICACIÓN */}
+      <section className="bg-zinc-950 py-10 text-center">
+
+        <h2 className="text-4xl font-bold mb-6">
+          📍 La Plazoleta
+        </h2>
+
+        <p className="mt-3">
+          Av. León Febres Cordero Km 17.5
+        </p>
+
+        <p>
+          Vía a la Aurora
+        </p>
+
+        <p className="mt-4 text-green-400 font-bold">
+          WhatsApp: 0991881506
+        </p>
 
       </section>
+      {/* GALERÍA */}
 
-      {/* COMPARTE Y GANA */}
+<section className="max-w-6xl mx-auto px-6 py-16">
+  <h2 className="text-4xl font-bold text-center mb-10 text-blue-500">
+    Trabajos Realizados
+  </h2>
+
+  <div className="grid md:grid-cols-2 gap-6">
+
+    <img
+  src="/hyundai.jpeg"
+  alt="Hyundai"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/espumactiva.jpeg"
+  alt="Espuma activa"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/fortunerespuma.jpeg"
+  alt="Fortune Espuma"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/fortunerr.jpeg"
+  alt="Toyota Fortuner"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/onix.jpeg"
+  alt="Chevrolet Onix"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/onixinterior.jpeg"
+  alt="Chevrolet Onix Interior"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/camionetajmcespuma.jpeg"
+  alt="Camioneta JMC Espuma"
+  className="rounded-xl shadow-lg"
+/>
+
+<img
+  src="/camionetajmclista.jpeg"
+  alt="Camioneta JMC Lista"
+  className="rounded-xl shadow-lg"
+  />
+  
+<img
+  src="/creta.jpeg"
+  alt="Hyundai Creta"
+  className="rounded-xl shadow-lg"
+  />
+  
+<img
+  src="/cretaladoder.jpeg"
+  alt="Hyundai Creta Lado Derecho"
+  className="rounded-xl shadow-lg"
+  />
+  
+<img
+  src="/motorinterior.jpeg"
+  alt="Motor Limpio"
+  className="rounded-xl shadow-lg"
+  />
+
+  </div>
+</section>
+
+<a
+  href="https://wa.me/593991881506"
+  target="_blank"
+  className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl text-3xl z-50"
+>
+  WhatsApp
+</a>
+
+{/* COMPARTE Y GANA */}
       <section className="max-w-6xl mx-auto px-6 pb-20">
 
         <div className="bg-zinc-900 border border-green-500 rounded-2xl p-8 text-center">
@@ -132,27 +270,6 @@ export default function Home() {
           </p>
 
         </div>
-
-      </section>
-
-      {/* UBICACIÓN */}
-      <section className="bg-zinc-950 py-10 text-center">
-
-        <h2 className="text-3xl font-bold">
-          📍 La Plazoleta
-        </h2>
-
-        <p className="mt-3">
-          Av. León Febres Cordero Km 17.5
-        </p>
-
-        <p>
-          Vía a la Aurora
-        </p>
-
-        <p className="mt-4 text-green-400 font-bold">
-          WhatsApp: 0991881506
-        </p>
 
       </section>
 
